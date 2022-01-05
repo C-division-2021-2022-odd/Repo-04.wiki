@@ -33,9 +33,30 @@
 |4.|It should be able to drop at particular place|
 |5.|It should move in specific directions|
 
-|
+|Table 3: Constraints identified|
+|-------------------------------|
 
+|SLno.|Constraints|
+|-----|-----------|
+|1.|The budget should not cross 5000rs|
+|2.|Weight of model should be between 7 to 8 kg|
+|3.|The model should work for atlest 45mins|
+|4.|It should lift atlest 5kg of weight|
+|5.|It should be charged within 30mins|
+|6.|It should lift the weight under 30sec|
+|7.|The maintenance charge should be under 500rs|
 
+|Table 4: Objective identified|
+|-----------------------------|
+
+|Slno.|Objective|
+|-----|---------|
+|1.|It should be automatic and semiautomatic|
+|2.|It should be used in industries and warehouse|
+|3.|It should be made of aluminum|
+|4.|It should be portable|
+|5.|The belt should be made of rubber|
+|6.|The model should work in extreme temperature|  
 
 
 
